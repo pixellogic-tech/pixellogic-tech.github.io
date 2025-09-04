@@ -1,0 +1,52 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{geometry}
+\usepackage{array}
+\usepackage{tikz}
+\geometry{margin=1in}
+
+% Brand colors
+\definecolor{brandblue}{HTML}{1E3A8A}
+\definecolor{brandlight}{HTML}{F3F4F6}
+
+\begin{document}
+
+\begin{center}
+  \includegraphics[width=0.5\textwidth]{logo-full.png}\\[1em]
+  {\LARGE \bfseries Pixel Logic}\\[0.5em]
+  {\large Red Team Automation \& SOC Validation}
+\end{center}
+
+\vspace{1cm}
+
+\section*{Why Pixel Logic?}
+Security teams struggle to validate their SOC tools and response processes against real-world attacks. Pixel Logic automates adversary simulations mapped to MITRE ATT\&CK, helping organizations prove their defenses actually work.
+
+\section*{Engagement Model}
+\renewcommand{\arraystretch}{1.4}
+\rowcolors{2}{brandlight}{white}
+\begin{tabular}{|>{\raggedright\arraybackslash}p{3cm}|p{10cm}|}
+\hline
+\rowcolor{brandblue} \color{white}{\textbf{Phase}} & \color{white}{\textbf{Details}} \\
+\hline
+Pilot Program & 30--45 days. Includes deployment help, safe ATT\&CK scenarios, and a SOC coverage report. Flat fee: \textbf{\$1,500--\$2,000}. \\
+Enterprise License & Annual subscription for continuous validation, reporting, and integrations. Pricing based on environment size (from \textbf{\$20k/year}). \\
+\hline
+\end{tabular}
+
+\section*{How It Works}
+\begin{tikzpicture}[node distance=2cm, auto, >=latex, thick]
+  \node[draw, rounded corners, fill=brandlight, minimum width=2.5cm, minimum height=1cm] (attacks) {Simulated Attacks};
+  \node[draw, rounded corners, fill=brandlight, right=3cm of attacks, minimum width=2.5cm, minimum height=1cm] (soc) {SOC Tools (SIEM, EDR)};
+  \node[draw, rounded corners, fill=brandlight, right=3cm of soc, minimum width=2.5cm, minimum height=1cm] (report) {Coverage Report};
+
+  \draw[->] (attacks) -- (soc);
+  \draw[->] (soc) -- (report);
+\end{tikzpicture}
+
+\section*{Call to Action}
+Get started today at \textbf{https://pixellogic-tech.github.io}\\
+Contact us: \texttt{pixellogic60@gmail.com} | \texttt{pixellogic\_dev@proton.me}
+
+\end{document}
